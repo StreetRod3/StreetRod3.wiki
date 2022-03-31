@@ -1,6 +1,7 @@
 So, what atmosphere do we want for each location?
 
 === Garage ===
+
 Lighting:
 -Indoor fluorescent bulbs?
 Audio:
@@ -19,6 +20,7 @@ Usable Items:
 -If there's a radio in the garage, what does it look like? What songs are playing?
 
 === Cafe ===
+
 Lighting:
 -Neon, all of it. Light should spill out from inside the cafe.
 Audio:
@@ -38,6 +40,7 @@ Usable Items:
 -What else can you do at the cafe?
 
 === Gas Station ===
+
 Lighting:
 -Is there a roof over the pumps? If so, that's probably lit. The sign and station should definitely be lit.
 Audio:
@@ -56,6 +59,7 @@ Usable Items:
 -Can you do anything else at the gas station?
 
 === Aqueduct ===
+
 Lighting:
 -Moonlight!
 Audio:
@@ -70,6 +74,7 @@ People:
 -Is anyone else here?
 
 === Detroit ===
+
 Lighting:
 -What season is the game taking place in?
 -Which areas are well-lit by street lights? Which areas aren't?
@@ -83,6 +88,7 @@ People:
 -Traffic behavior, if any?
 
 === The Car Interiors ===
+
 It's 2022, we can quite easily make cars feel more tangible than was possible in the '90s.
 Lighting:
 -Not really applicable, but how good should car headlights be? This is as much an aesthetic
