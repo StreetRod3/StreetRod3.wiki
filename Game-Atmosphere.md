@@ -1,6 +1,6 @@
 So, what atmosphere do we want for each location?
 
-=== Garage ===
+## Garage
 
 Lighting:
 * Indoor fluorescent bulbs?
@@ -20,7 +20,7 @@ Usable Items:
 * Which tools will be used for each task? The type, wear, and quality of a given tool can help to set the tone.
 * If there's a radio in the garage, what does it look like? What songs are playing?
 
-=== Cafe ===
+## Cafe
 
 Lighting:
 * Neon, all of it. Light should spill out from inside the cafe.
@@ -40,7 +40,7 @@ Usable Items:
 * How do you ask for a specific opponent?
 * What else can you do at the cafe?
 
-=== Gas Station ===
+## Gas Station
 
 Lighting:
 * Is there a roof over the pumps? If so, that's probably lit. The sign and station should definitely be lit.
@@ -59,7 +59,7 @@ Usable Items:
 * Washrag and bucket of water?
 * Can you do anything else at the gas station?
 
-=== Aqueduct ===
+## Aqueduct
 
 Lighting:
 * Moonlight!
@@ -74,7 +74,7 @@ Background/Foreground:
 People:
 * Is anyone else here?
 
-=== Detroit ===
+## Detroit
 
 Lighting:
 * What season is the game taking place in?
@@ -88,7 +88,7 @@ People:
 * Traffic vehicles? Parked vehicles?
 * Traffic behavior, if any?
 
-=== The Car Interiors ===
+## The Car Interiors
 
 It's 2022, we can quite easily make cars feel more tangible than was possible in the '90s.
 Lighting:
