@@ -10,8 +10,7 @@
 * Game Catch Phrase: Do we want one?
 
 
-=== General Info ===
-
+### General Info
 
 * Genre: Racing
 * Subgenre: Street Racing/Drag Racing
@@ -27,19 +26,19 @@
 
 
 
-=== Game Sales ===
+## Game Sales
 
 * Consumer Group: Fans of SR1/SR2, Muscle car fans, and racing game/sim fans.
 * Payment: What's the term for "you buy the game and that's it"?
 * Estimated price: TBD
 
-=== Game Atmosphere ===
+## Game Atmosphere
 
 TBD
 
 
 
-=== Game Play ===
+## Game Play
 
 * Executing Game Application: Do we want a menu to pick resolution and rendering device before launching?
 * Do we want any kinds of splash screens or intro videos?
@@ -55,7 +54,7 @@ TBD
 * End: Either a bathroom wall high score list, or a cutscene showing what happens when you win. Either way, you'll be returned to the main menu.
 * Why Is This All Fun?: Tuning cars is fun, racing cars is fun, and then there's the complicating factor that you'll have to wager for every last cent of money you can earn.
 
-=== Key Features ===
+## Key Features
 
 * Number of Levels: TBD
 * Number of Characters: TBD, but don't forget the fastest racer in the country.
@@ -63,7 +62,7 @@ TBD
 * Replayability: Should be moderately high, just by virtue of having lots of valid approaches to racing and picking opponents/challenges.
 * Audio Specifications: TBD
 
-=== Selling Features ===
+## Selling Features
 
 * Marketing Ideas: "It's Street Rod 3, at long last! The heir to the throne! All of the stuff you liked about the earlier games, but modernized and expanded!"
 * Unique Features: Immersive-sim levels of immersion in the era, in the style of SR1 and SR2. Also, there just aren't many games about muscle cars specifically today.
