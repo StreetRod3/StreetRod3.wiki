@@ -27,6 +27,8 @@ If an opponent accepts your challenge, accepts a pink slip as the wager, and win
 
 # Modifying and Tuning
 
+Wanna go faster, but can't afford a new car? Start swapping parts.
+
 ## Engine
 
 When installed in a car, completed, and coupled to a compatible, working transmission, an engine allows you to exchange gasoline for motion.
