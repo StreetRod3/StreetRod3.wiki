@@ -1,6 +1,6 @@
 Overall Menu Theme Ideas:
--Generic 2D menus with 2D or 3D background
--2D menus in a 3D space, camera moves to focus on each menu in the 3D space
+* Generic 2D menus with 2D or 3D background
+* 2D menus in a 3D space, camera moves to focus on each menu in the 3D space
 
 (What kinds of 3D spaces? Maybe a garage, maybe a diner, maybe someplace else...)
 
@@ -10,7 +10,8 @@ Overall Menu Theme Ideas:
 
 
 === New Game/Career ===
--Should there be a cutscene or text intro if the player picks this option,
+
+* Should there be a cutscene or text intro if the player picks this option,
 or should the player be dropped into an empty garage when choosing this option?
 
 === Load Game/Old Game ===
@@ -21,9 +22,11 @@ or should the player be dropped into an empty garage when choosing this option?
 
 
 === Options Menu ===
--What graphics options should be available?
--What audio options should be available?
--What gameplay options should be available?
+
+* What graphics options should be available?
+* What audio options should be available?
+* What gameplay options should be available?
 
 === Quit Game ===
--Do we want a "are you sure?" dialog? If so, what should it say?
+
+* Do we want a "are you sure?" dialog? If so, what should it say?
