@@ -29,16 +29,19 @@ Language: C++, maybe?
 
 
 === Game Sales ===
+
 Consumer Group: Fans of SR1/SR2, Muscle car fans, and racing game/sim fans.
 Payment: What's the term for "you buy the game and that's it"?
 Estimated price: TBD
 
 === Game Atmosphere ===
+
 TBD
 
 
 
 === Game Play ===
+
 Executing Game Application: Do we want a menu to pick resolution and rendering device before launching?
 Do we want any kinds of splash screens or intro videos?
 Game Options: Obviously there should be video, audio (subtitle?), and control options, but what gameplay-affecting
@@ -59,6 +62,7 @@ Why Is This All Fun?: Tuning cars is fun, racing cars is fun, and then there's t
 have to wager for every last cent of money you can earn.
 
 === Key Features ===
+
 Number of Levels: TBD
 Number of Characters: TBD, but don't forget the fastest racer in the country.
 Time of Game Play: TBD
@@ -67,6 +71,7 @@ opponents/challenges.
 Audio Specifications: TBD
 
 === Selling Features ===
+
 Marketing Ideas: "It's Street Rod 3, at long last! The heir to the throne! All of the stuff you liked about the
 earlier games, but modernized and expanded!"
 Unique Features: Immersive-sim levels of immersion in the era, in the style of SR1 and SR2. Also, there just
