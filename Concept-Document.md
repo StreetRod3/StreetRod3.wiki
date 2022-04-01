@@ -10,7 +10,7 @@
 * Game Catch Phrase: Do we want one?
 
 
-### General Info
+## General Info
 
 * Genre: Racing
 * Subgenre: Street Racing/Drag Racing
