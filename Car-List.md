@@ -27,3 +27,10 @@ Hellmark:
 
 * 1949-1950 Chevy Styleline Deluxe. Was a staple in SR1 as one of the starter cars.
 * 1963 Studebaker Avanti. Something different, would be cheaper, but ahead of its time.
+
+Svintox:
+
+* '65 Ford Mustang with slant-six.
+* '69 Plymouth Satellite with the 318.
+* '74 Pontiac Firebird Esprit 350 (would be cool to have my own car in the game)
+* '70 Dodge Dart with slant-six.
