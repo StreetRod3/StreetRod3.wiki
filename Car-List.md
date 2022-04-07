@@ -23,12 +23,12 @@ look like, but maybe its main strength is engine power, with handling a close se
 from factory. All had two door models, skylark and dart had four door options as well. I can’t
 imagine the slant six optioned models were all that fast
 
-Hellmark:
+Hellmark's suggestions:
 
 * 1949-1950 Chevy Styleline Deluxe. Was a staple in SR1 as one of the starter cars.
 * 1963 Studebaker Avanti. Something different, would be cheaper, but ahead of its time.
 
-Svintox:
+Svintox's suggestions:
 
 * '65 Ford Mustang with slant-six.
 * '69 Plymouth Satellite with the 318.
