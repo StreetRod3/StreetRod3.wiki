@@ -3,7 +3,7 @@ be driven by an opposing driver or for sale in the newspaper. Do we want this li
 year, or cost?
 
 
-Maxaxle suggestions:
+### Maxaxle's suggestions:
 
 1. 1950s/1960s sedan that was considered sporty in its own day. Not fast, but stable in the corners.
 2. 1960s/1970s economy car. Maybe a Falcon? Well-rounded, but not particularly good at any one thing.
@@ -17,7 +17,7 @@ look like, but maybe its main strength is engine power, with handling a close se
 6. I'd been joking at the time, but perhaps a Nash Metropolitan?
 
 
-0rigin's suggestions:
+### 0rigin's suggestions:
 
 * 2nd gen Buick Skylark
 * Plymouth Duster
@@ -29,12 +29,12 @@ All had slant 6 and larger v8 options from factory. All had two door models, sky
 
 
 
-Hellmark's suggestions:
+### Hellmark's suggestions:
 
 * 1949-1950 Chevy Styleline Deluxe. Was a staple in SR1 as one of the starter cars.
 * 1963 Studebaker Avanti. Something different, would be cheaper, but ahead of its time.
 
-Svintox's suggestions:
+### Svintox's suggestions:
 
 * '65 Ford Mustang with slant-six.
 * '69 Plymouth Satellite with the 318.
