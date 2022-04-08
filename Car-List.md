@@ -2,6 +2,8 @@ Here shall be a great big list of cars we want in the game! As listed, each vehi
 be driven by an opposing driver or for sale in the newspaper. Do we want this list sorted by manufacturer,
 year, or cost?
 
+Major question: What year does the game take place in? 1972/3?
+
 
 ### Maxaxle's suggestions:
 
