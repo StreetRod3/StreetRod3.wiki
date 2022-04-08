@@ -19,9 +19,15 @@ look like, but maybe its main strength is engine power, with handling a close se
 
 0rigin's suggestions:
 
-2nd gen Buick skylark, plymouth duster, 4th gen Dodge Dart. All had slant 6 and larger v8 options
-from factory. All had two door models, skylark and dart had four door options as well. I can’t
-imagine the slant six optioned models were all that fast
+* 2nd gen Buick Skylark
+* Plymouth Duster
+* 4th gen Dodge Dart
+
+All had slant 6 and larger v8 options from factory. All had two door models, skylark and dart had four door options as well. I can’t imagine the slant six optioned models were all that fast
+
+* 1967-1970 AMC Rebel
+
+
 
 Hellmark's suggestions:
 
